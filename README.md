@@ -33,37 +33,9 @@ But be careful... appearances can be deceiving. 👀
 - JavaScript / TypeScript
 - Vite
 
-## 🚀 Run Locally
 
-Want to explore the project on your own computer?
+   
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/Harshitha-10-08/Murder-at-Blackwood-Manor.git
-   ```
-
-2. Navigate into the project:
-
-   ```bash
-   cd Murder-at-Blackwood-Manor
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-## 👩🏻‍💻 Created By
-
-**Harshitha Tholkappian**
 
 A little creativity, a little mystery, and a lot of curiosity went into building this project. ♡
 
